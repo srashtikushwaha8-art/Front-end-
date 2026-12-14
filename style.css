@@ -1,0 +1,134 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Heading */
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* Subtitle */
+header p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    color: #777;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f7;
+    color: #252525;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 60px 24px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #101010;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 15px;
+    background: #B7A89A ;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.task-input input:focus {
+    border-color:#101010;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.task-input button {
+    padding: 0 22px;
+    background: #101010;
+    color: white; 
+    font-size: 14px;
+}
+
+.task-section {
+    margin-bottom: 30px;
+}
+
+.task-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.task {
+    background: #B7A89A ;
+    padding: 17px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    accent-color: #E6D5BD;
+}
+
+.delete {
+    background: transparent;
+    color: #101010;
+    font-size: 23px;
+}
+
+.delete:hover {
+    color: red;
+}
+
+.completed .task span {
+    text-decoration: line-through;
+    color: #999;
+}
